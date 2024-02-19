@@ -260,6 +260,10 @@ void sensor_aire(void){
 
 ```
 
+Schema:
+![Alt text](https://upload.wikimedia.org/wikipedia/commons/2/29/Air_Quality_Monitoring_with_Arduino.svg "a title")
+
+
 Contributing
 We welcome contributions from the community. If you have suggestions for improvements or new features, please feel free to open an issue or submit a pull request.
 
